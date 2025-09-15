@@ -1,0 +1,9 @@
+[Unit]
+Description Run sample.sh script
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/sample.sh
+
+[Install]
+WantedBy=default.target
